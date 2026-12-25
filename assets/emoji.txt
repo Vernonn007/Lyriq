@@ -1,0 +1,493 @@
+1	❤️	love loving heart hearts
+1	🌙	night tonight midnight moon lunar crescent nighttime
+1	🔥	fire lit burn burning flame flames hell blaze blazing bonfire campfire ignite ignited
+1	💃	dance dancing twirl groove grooving boogie
+1	🎵	music song humming hum la lalala
+1	💭	dream dreams dreaming think
+1	✨	light shine shining magic twinkle twinkling sparkling sparkles
+1	⭐	star stars
+1	🎉	party celebrate
+1	🤪	crazy wild
+1	🥰	baby babe bae darling sweetheart honey babies cherish tender affection
+1	👧	girl
+1	👦	boy
+1	🌍	world
+1	🏠	home house
+1	😢	cry crying tears sad
+1	😄	smile smiling happy
+1	😂	laugh laughing
+1	💋	kiss kissing
+1	♾️	forever always infinite infinity eternal eternity endless
+1	✅	ready done yes
+1	⏰	time clock late hours hour minute minutes seconds second
+1	💰	money rich cash
+1	🌧️	rain
+1	☀️	sun sunshine
+1	🌌	sky far
+1	🌊	ocean wave waves tide tides current drown drowning flood
+1	😇	angel saint innocent pure holy halo
+1	😈	devil evil sinner
+1	🥶	cold freezing
+1	🥵	hot sweat sweating sweaty steam heat
+1	🥴	drunk
+1	🚀	high fly flying rocket blastoff liftoff
+1	🏃	run running escape
+1	🚶	walk walking
+1	🍂	fall falling
+1	💔	broken break hurt hurting apart
+1	🥀	alone
+1	🥺	please
+1	😠	mad angry
+1	😨	scared fear afraid
+1	💯	real true 100 truth
+1	🏆	gold win winning trophy victory victorious conquer conquered
+1	👑	king queen throne
+1	💎	diamond diamonds
+1	🔫	gun shoot
+1	🚗	car drive driving
+1	📱	phone iphone cellphone mobile
+1	📞	call calling telephone ringing
+1	💬	text talk talking
+1	👀	eyes see look
+1	🙌	hands blessed blessing
+1	🤚	hand
+1	👏	clap
+1	🙏	pray god faith
+1	🚫	no never
+1	🛑	stop
+1	🟢	go
+1	⬆️	up
+1	⬇️	down
+1	⬅️	left
+1	➡️	right forward
+1	🕊️	free dove doves
+1	🍬	sweet candy
+1	🥃	drink
+1	🍾	bottle champagne
+1	💨	smoke gone vanish vanished fast quick speed speeding rush rushing hurry breeze
+1	🍃	weed
+1	⏳	wait
+1	📍	stay near
+1	🚪	leave leaving door doors exit enter entrance
+1	🙈	hide hiding
+1	🧭	lost compass direction
+1	📉	losing lose
+1	❌	fail
+1	💪	trying try strong strength muscle muscles power powerful tough
+1	🦁	brave courage lion lions
+1	🎮	control
+1	🔒	trapped stuck lock locked prison jail cage
+1	😣	pain
+1	😐	numb
+1	🤲	feel feeling
+1	🎭	fake stage mask masks pretend pretending actor drama
+1	🤥	lie lies
+1	🤫	secret secrets whisper
+1	🔮	mystery destiny future fortune fate prophecy
+1	⏮️	past
+1	📅	today tomorrow yesterday week weeks month months year years day days date
+1	🔁	again
+1	👋	away hello hi hey goodbye bye farewell waving
+1	🤏	close
+1	🤝	together
+1	😔	lonely
+1	🎂	birthday
+1	⚰️	death coffin funeral
+1	💀	dead
+1	🫀	alive
+1	🌱	life
+1	⚡	electric electricity spark sparks thunder lightning
+1	🧊	ice frost frosty
+1	❄️	snow
+1	🌬️	wind
+1	⛈️	storm
+1	🌈	rainbow colors colours colorful colourful
+1	🥈	silver
+1	🦪	pearl
+1	💍	ring engaged engagement propose marry married marriage
+1	⛓️	chain chains
+1	🔑	key keys
+1	🪞	mirror reflection reflections
+1	💥	shatter crash bang boom blast blasting smash smashing
+1	🎈	float floating balloons
+1	🏊	swim swimming
+1	🎤	sing singing mic microphone rapper rap hiphop
+1	🥁	beat drum drums drummer
+1	🎶	rhythm melody harmony lyrics lyric track tracks album
+1	🎙️	voice
+1	😱	scream screaming
+1	📢	shout
+1	🤐	silence
+1	💫	soul stardust
+1	👻	spirit ghost
+1	🧠	mind brain brains smart genius clever
+1	🩸	blood bleed bleeding bleeds
+1	☹️	frown
+1	🤗	hug hugging
+1	🤸	jump jumping flip flips tumble
+1	🧗	climb climbing
+1	⚔️	war battle battles warrior warriors
+1	✌️	peace
+1	😡	hate hating anger fury livid
+1	🌠	wish wishing shooting meteor comet
+1	🌅	morning sunrise dawn daybreak horizon
+1	🌆	evening dusk twilight
+1	👥	crowd
+1	💒	wedding
+1	👶	born
+1	🌇	sunset
+1	🏝️	paradise getaway vacation holiday
+1	☁️	heaven cloud clouds cloudy fog foggy mist misty
+1	⛪	church chapel
+1	💉	addict addicted needle needles drug drugs
+1	☠️	poison skull skeleton danger deadly
+1	💊	pills pill medicine
+1	🔦	spotlight flashlight
+1	🏰	empire castle castles kingdom palace
+1	🐐	legend legendary goat greatest
+1	🌟	icon glow glowing glitter glittering shimmer shimmering glamour glamorous
+1	😤	savage pride proud fierce stubborn
+1	🦹	villain
+1	🦸	hero superhero superman
+1	👹	monster
+1	😍	adore adored crush gorgeous beautiful pretty lovely cute obsessed obsession
+1	😘	mwah smooch xoxo
+1	😎	cool swag swagger shades sunglasses chill smooth fresh
+1	😏	smirk flirt flirting tease teasing naughty
+1	😉	wink winking
+1	😴	sleep sleeping asleep sleepy snooze nap bed tired
+1	🥱	yawn bored boring
+1	😭	sob sobbing weep weeping bawling
+1	😩	weary exhausted drained
+1	🤯	mindblown shocked shock amazed amazing unreal insane
+1	😳	blush blushing embarrassed shy
+1	🤬	curse cursing furious rage
+1	🥹	grateful thankful touched
+1	🤩	wow starstruck fantastic
+1	😌	relief relaxed calm peaceful serene
+1	🤔	wonder wonders wondering maybe doubt unsure why question questions guess
+1	🙄	whatever sarcasm
+1	😬	awkward cringe
+1	🤤	crave craving hungry desire
+1	😵	dizzy dizziness faint
+1	🤢	sick nausea disgust disgusting
+1	🤒	fever ill illness
+1	🥲	bittersweet nostalgia nostalgic
+1	😞	disappointed disappoint regret sorry
+1	🤕	wound wounded bruised scar scars
+1	😶	speechless quiet mute
+1	🫠	melt melting meltdown
+1	💘	cupid arrow romance romantic
+1	💕	affair lover lovers darlin
+1	💞	soulmate soulmates
+1	💓	heartbeat beating pulse
+1	💗	devotion devoted
+1	💖	sparkle precious
+1	💝	gift gifts present
+1	💑	couple couples
+1	👫	friend friends friendship buddy buddies
+1	🫶	care caring support
+1	🤍	innocence white
+1	🖤	dark darkness black
+1	💙	blue
+1	💚	green envy jealous jealousy
+1	💛	yellow
+1	🧡	orange
+1	💜	purple violet
+1	🩷	pink
+1	👰	bride
+1	🤵	groom
+1	🤰	pregnant
+1	👨‍👩‍👧	family families
+1	👩	woman women lady ladies mama mother mom mommy
+1	👨	man men gentleman daddy father dad papa
+1	👵	grandma grandmother
+1	👴	grandpa grandfather
+1	🧒	child kid kids children youth young
+1	👯	sisters twins
+1	🫂	comfort embrace embracing
+1	👁️	eye
+1	👄	lips mouth
+1	👅	tongue taste
+1	👂	ear ears hear hearing listen listening
+1	👃	nose smell
+1	🦶	foot feet toes
+1	🦵	leg legs knee knees
+1	☝️	finger
+1	👉	point pointing
+1	🤞	luck lucky hopeful hope hoping
+1	✋	halt
+1	👊	fist fight fighting fighter punch
+1	🤘	rock rockstar metal
+1	🤙	hang loose
+1	🖐️	palm palms
+1	✍️	write writing wrote written pen
+1	🦴	bone bones
+1	🫁	breath breathe breathing
+1	🦷	teeth tooth
+1	👣	footsteps footprints steps step
+1	💅	nails nail slay
+1	🧍	stand standing
+1	🕺	moves moonwalk disco
+1	🏋️	lift lifting
+1	🧘	meditate meditation
+1	🏄	surf surfing
+1	🚴	ride riding bike bicycle
+1	🏇	gallop horseback
+1	⛹️	ball basketball hoops
+1	🌹	rose roses flower flowers petals bloom blooming
+1	🌸	blossom cherry spring
+1	🌻	sunflower daisy
+1	🌷	tulip tulips
+1	🌿	herb herbs leaf leaves grass garden
+1	🌳	tree trees forest woods
+1	🌴	island tropical beach beaches
+1	🍁	autumn maple
+1	🌵	desert cactus
+1	⛰️	hill hills valley
+1	🏔️	alps
+1	🌋	eruption erupt
+1	🏜️	dust dusty sand sands
+1	🏖️	shore shoreline coast seaside
+1	🌃	city citylights downtown
+1	🌕	fullmoon
+1	☄️	asteroid
+1	🪐	planet planets saturn orbit galaxy universe cosmos cosmic space
+1	🌎	earth globe
+1	🌫️	haze hazy blur blurry
+1	🌪️	tornado twister whirlwind hurricane
+1	🌩️	thunderstorm
+1	☔	umbrella drizzle pouring
+1	💧	drop drops droplet water tear drip dripping
+1	🐺	wolf wolves howl
+1	🦅	eagle
+1	🦋	butterfly butterflies
+1	🐝	bee bees
+1	🐍	snake snakes serpent
+1	🐴	horse horses pony
+1	🐶	dog dogs puppy
+1	🐱	cat cats kitten kitty
+1	🐦	bird birds sparrow
+1	🐯	tiger tigers
+1	🐻	bear bears
+1	🐢	turtle slow
+1	🐟	fish fishing
+1	🦈	shark sharks
+1	🐬	dolphin
+1	🕷️	spider spiders web
+1	🦇	bat bats
+1	🐀	rat rats mouse
+1	🦂	scorpion sting
+1	🐉	dragon dragons
+1	🦄	unicorn
+1	🐒	monkey monkeys ape
+1	🐘	elephant
+1	🐑	sheep lamb
+1	🐓	rooster cock
+1	🪽	wings
+1	🪶	feather feathers
+1	🐾	paw paws
+1	🍎	apple apples
+1	🍒	cherries
+1	🍓	strawberry strawberries berry berries
+1	🍑	peach peaches
+1	🍋	lemon lemons lemonade
+1	🍌	banana bananas
+1	🍉	watermelon melon
+1	🥥	coconut
+1	🍯	syrup nectar
+1	🍰	cake cakes dessert
+1	🍪	cookie cookies
+1	🍫	chocolate
+1	🍭	lollipop sugar
+1	🍩	donut doughnut
+1	🍕	pizza
+1	🍔	burger burgers hamburger
+1	🍟	fries
+1	🌮	taco tacos
+1	🍜	noodle noodles ramen
+1	🍣	sushi
+1	🍞	bread
+1	🧀	cheese
+1	🥚	egg eggs
+1	🍳	breakfast
+1	☕	coffee tea cup espresso latte
+1	🍺	beer beers pint bar pub
+1	🍷	wine whiskey whisky vodka rum liquor cocktail cocktails tequila shots shot
+1	🥂	toast cheers
+1	🍸	martini
+1	🍽️	dinner lunch eat eating food feast
+1	🥄	spoon
+1	🔪	knife knives blade cut cutting stab
+1	🧂	salt
+1	🌶️	spicy pepper chili
+1	🍿	popcorn
+1	💻	computer laptop screen code
+1	📺	tv television
+1	📷	camera photo photos picture pictures photograph snapshot
+1	🎬	movie movies film cinema scene action
+1	🎥	video videos record recording
+1	📻	radio
+1	🎧	headphones headphone earphones
+1	🎸	guitar guitars strum
+1	🎹	piano keyboard
+1	🎷	saxophone sax jazz
+1	🎺	trumpet horn horns
+1	🎻	violin strings
+1	🎼	symphony tune tunes notes
+1	🪩	discoball nightclub club clubs
+1	💿	vinyl cd disc
+1	🔔	bell bells alarm chime
+1	📖	book books story stories page pages read reading
+1	✉️	letter letters mail email message messages
+1	📝	note paper
+1	📚	school class library study
+1	🎓	graduate graduation college
+1	💡	idea ideas bulb bright
+1	🕯️	candle candles candlelight
+1	🪔	lamp lantern
+1	🔓	unlock unlocked open
+1	🪟	window windows
+1	🛏️	bedroom pillow pillows sheets
+1	🛋️	couch sofa
+1	🪑	chair seat
+1	🚿	shower
+1	🛁	bath bathtub
+1	🧼	clean cleaning soap wash washing
+1	💣	bomb bombs explode explosion explosive
+1	🧨	dynamite firecracker
+1	🗡️	dagger sword swords
+1	🛡️	shield protect protection safe
+1	🏹	bow arrows
+1	⚖️	justice judge fair balance
+1	🔗	link links connect connected connection
+1	🧲	magnet attract attraction
+1	⚙️	gear gears machine machines engine motor
+1	🔧	fix fixing repair wrench tool tools
+1	🔨	hammer build building built
+1	🧱	wall walls brick bricks
+1	🪜	ladder
+1	🎁	wrapped ribbon
+1	🎊	confetti
+1	🎄	christmas xmas
+1	🎃	halloween pumpkin
+1	🎅	santa
+1	🕎	hanukkah
+1	🪅	piñata pinata
+1	🎰	jackpot casino gamble gambling slot
+1	🎲	dice chance risk roll rolling
+1	🃏	joker cards card poker
+1	♟️	chess game games play playing player
+1	🎯	target aim aiming goal goals
+1	⚽	soccer football
+1	🏈	touchdown
+1	⚾	baseball
+1	🥊	boxing boxer champion champions
+1	🏁	race racing finish finishline
+1	🥇	first number1 best
+1	🏅	medal medals
+1	🎖️	honor honour
+1	📈	growth grow growing profit
+1	📊	stats chart
+1	💸	spend spending broke bills debt paid pay paying wasted waste
+1	💵	dollar dollars bucks bank
+1	🪙	coin coins penny pennies change
+1	🛍️	shopping shop buy buying store
+1	👜	bag purse
+1	👠	heels shoe shoes
+1	👟	sneakers kicks
+1	🧢	cap hat
+1	👗	dress
+1	👔	suit tie
+1	🧥	jacket coat
+1	🕶️	glasses
+1	⌚	watch wristwatch
+1	🧳	suitcase luggage travel traveling
+1	🎒	backpack
+1	🗺️	map maps
+1	⛵	boat boats sail sailing ship ships sailor
+1	⚓	anchor harbor harbour port
+1	✈️	plane airplane flight airport jet
+1	🚁	helicopter chopper
+1	🚂	train trains railroad
+1	🚌	bus
+1	🚕	taxi cab uber
+1	🏍️	motorcycle harley
+1	🚓	police cops cop sirens siren
+1	🚑	ambulance
+1	🚒	firetruck
+1	🛣️	road roads highway street streets
+1	🌉	bridge bridges
+1	🏙️	town buildings
+1	🏢	office work working job
+1	🏥	hospital doctor
+1	🏫	classroom
+1	🗽	liberty america american usa
+1	🗼	paris
+1	🎡	carnival circus
+1	🕌	mosque
+1	🛕	temple
+1	🪦	tombstone graveyard cemetery
+1	🧟	zombie zombies undead
+1	🧛	vampire vampires dracula
+1	🧙	wizard witch witches spell spells
+1	🧚	fairy fairies
+1	🧜	mermaid mermaids
+1	👽	alien aliens ufo
+1	🤖	robot robots android
+1	🕳️	hole holes void
+1	🌀	swirl spin spinning whirl
+1	🧿	amulet charm
+1	🪄	wand abracadabra
+1	⌛	hourglass
+1	🕐	oclock
+1	🔙	back return returning
+1	🔝	top
+1	🆘	help sos save saved saving rescue
+1	🆗	okay ok alright
+1	🆕	new
+1	🆓	freedom
+1	🔞	adult
+1	‼️	warning attention
+1	❗	now
+1	❤️‍🔥	passion passionate
+1	❤️‍🩹	healing heal healed
+1	💦	splash splashing wet
+1	🫧	bubble bubbles foam
+1	🌡️	temperature
+1	🚬	cigarette cigarettes cigar smoking
+1	🫡	salute soldier soldiers army
+1	🏴‍☠️	pirate pirates outlaw
+1	🤠	cowboy cowboys western
+1	👮	officer
+1	🕵️	detective spy investigate
+1	🥷	ninja
+1	🧞	genie
+1	📡	signal signals satellite
+1	🌐	internet online worldwide
+1	🏳️‍🌈	gay lgbt
+2	❤️	amor corazón corazon cariño coração amour coeur حب حبي حبيبي حبيبتي قلب قلبي عشق സ്നേഹം സ്നേഹ പ്രണയം പ്രണയ ഹൃദയം ഹൃദയ പ്രേമം പ്രേമ प्यार प्रेम इश्क दिल मोहब्बत
+2	🔥	fuego candela fogo feu نار نيران حريق തീ തീയ അഗ്നി आग
+2	❄️	frío frio hielo nieve neve gelo froid ثلج برد شتاء മഞ്ഞ് മഞ്ഞു തണുപ്പ് बर्फ ठंड
+2	🌙	luna noche lua noite lune nuit قمر ليل هلال ചന്ദ്രൻ ചന്ദ്ര നിലാവ് രാത്രി चाँद चांद रात
+2	☀️	sol soleil شمس സൂര്യൻ സൂര്യ വെയിൽ सूरज धूप
+2	✨	ضوء luz brillar lumière نور വെളിച്ചം വെളിച്ച പ്രകാശം रोशनी चमक
+2	⭐	estrella estrela étoile نجمة نجوم نجم നക്ഷത്രം നക്ഷത്ര താരം तारे तारा
+2	🌧️	lluvia chuva pluie مطر മഴ മഴയ बारिश
+2	😢	lágrimas lagrimas llorar lágrima larmes دموع دمعة بكاء حزن കണ്ണീർ കണ്ണുനീർ കരയ സങ്കടം ദുഃഖം आँसू आंसू दर्द रो
+2	🌊	mar ola olas onda vague بحر موج امواج കടൽ തിര തിരമാല समंदर
+2	💃	bailar baila baile dançar dança danser رقص ارقص നൃത്തം നൃത്ത ആട
+2	🎵	canción cancion música musica chanson musique اغنية غنية موسيقى اغاني പാട്ട് പാട്ടു സംഗീതം गाना गीत संगीत
+2	💭	sueño sueños soñar sonho rêve حلم احلام خيال സ്വപ്നം സ്വപ്ന കിനാവ് ख़्वाब ख्वाब सपना सपने
+2	☁️	nube nubes cielo nuvem ciel سحاب غيم سماء മേഘം മേഘ ആകാശം आसमान बादल
+2	👑	rey reina rei roi ملك ملكة രാജാവ് രാജാവി രാജ രാജ്ഞി
+2	💀	muerte morir morte mort موت مات മരണം മരണ मौत
+2	🌹	rosa flor fleur وردة زهرة പൂവ് പൂ റോസ് फूल गुलाब
+2	🏠	casa hogar maison بيت دار വീട് വീടി घर
+2	🌍	mundo monde عالم دنيا ലോകം ലോക दुनिया
+2	🕊️	paz paix سلام സമാധാനം शांति
+2	😊	feliz sonrisa heureux sourire فرح سعيد ابتسامة സന്തോഷം ചിരി ചിരിക്ക खुशी मुस्कान
+2	🙏	dios deus dieu الله ربي دعاء ദൈവം ദൈവ പ്രാർത്ഥന भगवान दुआ
+2	🍃	viento vento vent ريح نسيم കാറ്റ് കാറ്റി हवा
+2	🌅	amanecer aurora فجر صباح പുലർ പുലരി सुबह
+2	🎉	fiesta festa fête حفلة ഉത്സവം ആഘോഷം ആഘോഷ പാർട്ടി

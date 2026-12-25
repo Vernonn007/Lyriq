@@ -1,0 +1,122 @@
+deco	❤️ 💕	\b(lov(e|es|ed|in'?|ing|er|ers)|heart(s|beat)?|kiss(es|ing)?|darlin'?g?|babe|baby|bae|sweetheart)\b
+deco	🔥	\b(fire|burn(s|ing|ed)?|flames?|hot|lit|heat)\b
+deco	🌹	\b(roses?|flowers?|bloom(s|ing)?|petals?)\b
+deco	🌙 ✨	\b(moon|midnight|tonight|night)\b
+deco	✨ ⭐	\b(stars?|shine|shinin'?g?|sparkl(e|es|ing)|glow(s|ing)?|diamonds?|gold(en)?)\b
+deco	💸 💵	\b(money|cash|rich|dollars?|bands|racks|paid|bills)\b
+deco	💧	\b(cry(in'?g?)?|cried|tears?|rain(in'?g?)?|sad)\b
+deco	🎶	\b(danc(e|es|ing|in')|music|song|sing(in'?g?)?|melody|rhythm)\b
+deco	☀️	\b(sun|sunshine|summer|sunny)\b
+deco	🥂	\b(party|drunk|drink(s|in'?g?)?|champagne|toast|cheers)\b
+fx	Balloons	\b(happy birthday|birthday)\b
+fx	Fireworks	\b(happy new year|new year'?s?|fireworks?|light up the sky)\b
+fx	Confetti	\b(congrats|congratulations|celebrate|celebration|let'?s party|party|cheers)\b
+fx	Lasers	\b(pew pew|lasers?|rave)\b
+fx	Love	\b(lov(e|es|ed|in'?|ing|er|ers)|la-la-love|heart(s|beat)?|kiss(es|ing)?|darlin'?g?)\b
+fx	Spotlight	\b(spotlight|all eyes on me|centre stage|center stage|in the light)\b
+fx	Echo	\b(echo(es|ing)?|over and over|again and again|on repeat)\b
+fx	Slam	\b(boom|bang|slam|crash(ing)?|smash(ed)?|knock(ed)? you down)\b
+fx	Ink	\b(secrets?|hidden|hide|mystery|invisible)\b
+fx	Gentle	\b(whisper(s|ing)?|softly|quietly|gently|hush)\b
+fx	Loud	\b(scream(ing)?|shout(ing)?|yell(ing)?|loud(er)?)\b
+map		\b(around (my|the|this) town|my town|downtown|home ?town|in the city|city lights|these streets|the streets|on the block|my hood|neighbou?rhood|on my way|across town|down the road|highway|freeway|interstate|miles away|drivin'?|driving)\b
+place	piccadilly	Piccadilly Circus, London
+place	london	Piccadilly Circus, London
+place	manchester	Piccadilly Gardens, Manchester
+place	liverpool	Mathew Street, Liverpool
+place	dublin	Temple Bar, Dublin
+place	paris	Champs-Élysées, Paris
+place	berlin	Brandenburg Gate, Berlin
+place	amsterdam	Dam Square, Amsterdam
+place	barcelona	La Rambla, Barcelona
+place	madrid	Puerta del Sol, Madrid
+place	rome	Colosseum, Rome
+place	milan	Duomo di Milano, Milan
+place	stockholm	Gamla Stan, Stockholm
+place	ibiza	Ibiza Town, Ibiza
+place	brooklyn	Brooklyn Bridge, New York
+place	harlem	Apollo Theater, Harlem
+place	bronx	Yankee Stadium, The Bronx
+place	manhattan	Times Square, New York
+place	new york	Times Square, New York
+place	times square	Times Square, New York
+place	hollywood	Hollywood Walk of Fame, Los Angeles
+place	los angeles	Hollywood Boulevard, Los Angeles
+place	compton	Compton, California
+place	malibu	Malibu Pier, Malibu
+place	california	Hollywood Boulevard, Los Angeles
+place	san francisco	Golden Gate Bridge, San Francisco
+place	oakland	Lake Merritt, Oakland
+place	las vegas	Las Vegas Strip, Las Vegas
+place	vegas	Las Vegas Strip, Las Vegas
+place	atlanta	Peachtree Street, Atlanta
+place	miami	Ocean Drive, Miami Beach
+place	houston	Downtown Houston, Houston
+place	texas	East 6th Street, Austin, Texas
+place	dallas	Deep Ellum, Dallas
+place	chicago	Cloud Gate, Chicago
+place	detroit	Motown Museum, Detroit
+place	memphis	Beale Street, Memphis
+place	nashville	Broadway, Nashville
+place	new orleans	Bourbon Street, New Orleans
+place	philly	Rocky Steps, Philadelphia
+place	philadelphia	Rocky Steps, Philadelphia
+place	boston	Fenway Park, Boston
+place	seattle	Pike Place Market, Seattle
+place	toronto	Yonge-Dundas Square, Toronto
+place	the 6ix	CN Tower, Toronto
+place	montreal	Old Montreal, Montreal
+place	tokyo	Shibuya Crossing, Tokyo
+place	seoul	Gangnam Station, Seoul
+place	hong kong	Victoria Harbour, Hong Kong
+place	dubai	Burj Khalifa, Dubai
+place	sydney	Sydney Opera House, Sydney
+place	melbourne	Flinders Street Station, Melbourne
+place	mumbai	Marine Drive, Mumbai
+place	bombay	Marine Drive, Mumbai
+place	delhi	India Gate, New Delhi
+place	bangalore	MG Road, Bengaluru
+place	chennai	Marina Beach, Chennai
+place	kerala	Fort Kochi, Kochi
+place	kochi	Fort Kochi, Kochi
+place	trivandrum	Kovalam Beach, Thiruvananthapuram
+place	lagos	Lekki Conservation Centre, Lagos
+place	kingston	Emancipation Park, Kingston
+place	havana	Malecón, Havana
+place	rio	Copacabana, Rio de Janeiro
+place	puerto rico	Old San Juan, Puerto Rico
+place	mexico	Zócalo, Mexico City
+cap	LA	Hollywood Boulevard, Los Angeles
+cap	L.A.	Hollywood Boulevard, Los Angeles
+cap	NYC	Times Square, New York
+cap	NY	Times Square, New York
+cap	ATL	Peachtree Street, Atlanta
+cap	H-Town	Downtown Houston, Houston
+cap	UK	Piccadilly Circus, London
+more	Times Square, New York	Times Square, New York|Empire State Building, New York|Brooklyn Bridge, New York|Bethesda Terrace, Central Park, New York|Rockefeller Center, New York|Grand Central Terminal, New York|One World Trade Center, New York|Flatiron Building, New York|Madison Square Garden, New York|Apollo Theater, Harlem, New York|Battery Park, New York|Washington Square Park, New York
+more	Piccadilly Circus, London	Piccadilly Circus, London|Big Ben, London|Tower Bridge, London|Buckingham Palace, London|Camden Market, London|Shoreditch High Street, London|Abbey Road, London|Notting Hill, London
+more	Hollywood Boulevard, Los Angeles	Hollywood Walk of Fame, Los Angeles|Santa Monica Pier, Santa Monica|Griffith Observatory, Los Angeles|Venice Beach Boardwalk, Los Angeles|Rodeo Drive, Beverly Hills|Crypto.com Arena, Los Angeles|Sunset Boulevard, West Hollywood
+more	Hollywood Walk of Fame, Los Angeles	Hollywood Walk of Fame, Los Angeles|Griffith Observatory, Los Angeles|Sunset Boulevard, West Hollywood
+more	Champs-Élysées, Paris	Champs-Élysées, Paris|Eiffel Tower, Paris|Louvre, Paris|Sacré-Cœur, Montmartre, Paris|Notre-Dame de Paris, Paris
+more	Shibuya Crossing, Tokyo	Shibuya Crossing, Tokyo|Tokyo Tower, Tokyo|Sensō-ji, Asakusa, Tokyo|Shinjuku Station, Tokyo|Takeshita Street, Harajuku, Tokyo
+more	Cloud Gate, Chicago	Cloud Gate, Chicago|Navy Pier, Chicago|Willis Tower, Chicago|Wrigley Field, Chicago|Magnificent Mile, Chicago
+more	Ocean Drive, Miami Beach	Ocean Drive, Miami Beach|Wynwood Walls, Miami|Bayside Marketplace, Miami|Calle Ocho, Little Havana, Miami
+more	Peachtree Street, Atlanta	Peachtree Street, Atlanta|Centennial Olympic Park, Atlanta|Mercedes-Benz Stadium, Atlanta|Ponce City Market, Atlanta
+more	Downtown Houston, Houston	Downtown Houston, Houston|Toyota Center, Houston|NRG Stadium, Houston|Emancipation Park, Houston|The Galleria, Houston
+more	Yonge-Dundas Square, Toronto	Yonge-Dundas Square, Toronto|CN Tower, Toronto|Distillery District, Toronto|Kensington Market, Toronto
+more	CN Tower, Toronto	CN Tower, Toronto|Yonge-Dundas Square, Toronto|Distillery District, Toronto|Kensington Market, Toronto
+more	Las Vegas Strip, Las Vegas	Las Vegas Strip, Las Vegas|Bellagio Fountains, Las Vegas|Fremont Street, Las Vegas
+more	Brooklyn Bridge, New York	Brooklyn Bridge, New York|Barclays Center, Brooklyn|Coney Island, Brooklyn|DUMBO, Brooklyn
+more	Golden Gate Bridge, San Francisco	Golden Gate Bridge, San Francisco|Lombard Street, San Francisco|Fisherman's Wharf, San Francisco
+more	Marine Drive, Mumbai	Marine Drive, Mumbai|Gateway of India, Mumbai|Bandra Bandstand, Mumbai|Juhu Beach, Mumbai
+more	India Gate, New Delhi	India Gate, New Delhi|Connaught Place, New Delhi|Hauz Khas Village, New Delhi
+more	Colosseum, Rome	Colosseum, Rome|Trevi Fountain, Rome|Spanish Steps, Rome
+more	Burj Khalifa, Dubai	Burj Khalifa, Dubai|Dubai Marina, Dubai|Palm Jumeirah, Dubai
+famous		Piccadilly Circus, London
+famous		Times Square, New York
+famous		Shibuya Crossing, Tokyo
+famous		Hollywood Boulevard, Los Angeles
+famous		Ocean Drive, Miami Beach
+famous		Champs-Élysées, Paris
+famous		Yonge-Dundas Square, Toronto
+famous		Marine Drive, Mumbai
