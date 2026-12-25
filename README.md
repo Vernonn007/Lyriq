@@ -149,6 +149,5 @@ Install [Rust](https://rustup.rs), then run `build.bat`. It makes `Lyriq.exe`, w
 - Emoji: [Noto Emoji](https://github.com/googlefonts/noto-emoji) by Google
 - Fonts: [Poppins](https://github.com/itfoundry/Poppins) and Archivo, under the SIL Open Font License
 - Maps: © OpenStreetMap contributors
-- The Light flow background is a port of the light shader behind Wayglim
 
 Lyrics and covers belong to their owners. Lyriq is not affiliated with Spotify, Apple, Cider or any other service named here.
